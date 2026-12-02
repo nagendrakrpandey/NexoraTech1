@@ -59,14 +59,14 @@ export const WhatWeDoSection: React.FC = () => {
     <section className="relative overflow-hidden border-b border-white/10 bg-[#08090b] py-20 text-white sm:py-24 lg:py-28" id="services">
       <div aria-hidden="true" className="pointer-events-none absolute -left-48 top-20 h-[34rem] w-[34rem] rounded-full bg-cyan-500/[0.07] blur-[140px]" />
       <div aria-hidden="true" className="pointer-events-none absolute -right-40 bottom-0 h-[28rem] w-[28rem] rounded-full bg-blue-600/[0.06] blur-[130px]" />
-<div className="relative ml-0 mr-auto grid w-full max-w-[1600px] grid-cols-1 gap-x-8 gap-y-8 px-2 sm:px-4 lg:grid-cols-[minmax(250px,0.9fr)_minmax(0,2.7fr)] lg:gap-x-8 lg:px-6 xl:px-8">
+      <div className="relative ml-0 mr-auto grid w-full max-w-[1600px] grid-cols-1 gap-x-8 gap-y-8 px-4 sm:px-6 lg:grid-cols-[minmax(250px,0.9fr)_minmax(0,2.7fr)] lg:gap-x-8 lg:px-6 xl:px-8">
         <div className="lg:sticky lg:top-28 lg:self-start">
           <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/[0.045] px-3.5 py-2 text-[10px] font-semibold uppercase tracking-[0.17em] text-slate-300 sm:text-[11px]">
             <Sparkles className="h-3.5 w-3.5 text-cyan-300" />
             <span>Capabilities &amp; Services Catalog</span>
           </div>
-          <h2 className="max-w-[560px] text-[2.6rem] font-semibold leading-[1.04] tracking-[-0.045em] text-white sm:text-5xl xl:text-[3.65rem]">
-            Modern & High-Tech<span className="text-slate-400">Sleek-Enterprises.</span>
+          <h2 className="max-w-[560px] text-3xl font-semibold leading-[1.06] tracking-[-0.04em] text-white sm:text-5xl xl:text-[3.65rem]">
+            Modern &amp; High-Tech <span className="text-slate-400">Sleek-Enterprises.</span>
           </h2>
           <p className="mt-6 max-w-md text-sm leading-7 text-slate-400 sm:text-[15px]">
             From the first product decision to dependable day-to-day operations, our teams bring strategy, design, software, and infrastructure together.

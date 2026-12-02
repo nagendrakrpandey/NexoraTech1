@@ -354,20 +354,20 @@ export const Header: React.FC = () => {
   return (
     <div
       ref={navWrapperRef}
-      className="sticky top-3 sm:top-4 z-50 w-full px-3 sm:px-6 lg:px-8 max-w-7xl mx-auto transition-all duration-300 relative"
+      className="sticky top-3 sm:top-4 z-50 w-full px-3 sm:px-6 lg:px-8 max-w-7xl mx-auto transition-all duration-300"
     >
-      <header className="bg-[#DFE2E6]/95 backdrop-blur-md border border-white/70 shadow-[0_8px_30px_rgba(0,0,0,0.08)] rounded-2xl px-4 sm:px-6 py-2.5 sm:py-3 transition-all duration-300 relative z-20">
-        <div className="flex items-center justify-between gap-4">
+      <header className="bg-[#DFE2E6]/95 backdrop-blur-md border border-white/70 shadow-[0_8px_30px_rgba(0,0,0,0.08)] rounded-2xl px-3.5 sm:px-6 py-2.5 sm:py-3 transition-all duration-300 relative z-20 overflow-hidden">
+        <div className="flex items-center justify-between gap-2 sm:gap-4 min-w-0">
 
           {/* Brand Logo */}
-          <div className="shrink-0 flex items-center">
+          <div className="min-w-0 shrink flex items-center">
             <Link
               href="/"
               onClick={() => setActiveTab("home")}
               aria-label="NexoraTech Home"
-              className="inline-flex items-center shrink-0 focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-600 rounded-lg"
+              className="inline-flex items-center min-w-0 max-w-full focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-600 rounded-lg"
             >
-              <Logo variant="horizontal" width={180} height={38} />
+              <Logo variant="horizontal" width={180} height={38} className="max-w-full" />
             </Link>
           </div>
 
@@ -483,23 +483,23 @@ export const Header: React.FC = () => {
             </Link>
           </nav>
 
-          {/* Right Action: "Get a Demo ->" Button */}
-          <div className="flex items-center gap-3">
+          {/* Right Action: "Get a Demo ->" Button (sm+) & Mobile Menu Toggle */}
+          <div className="flex items-center gap-2 sm:gap-3 shrink-0">
             <button
               type="button"
               onClick={openConsultation}
               id="nav-primary-cta"
-              className="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-xl text-xs sm:text-sm font-semibold text-white bg-black hover:bg-neutral-800 shadow-sm hover:shadow transition-all duration-200 hover:translate-x-0.5 active:translate-x-0 shrink-0"
+              className="hidden sm:inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-xl text-sm font-semibold text-white bg-black hover:bg-neutral-800 shadow-sm hover:shadow transition-all duration-200 hover:translate-x-0.5 active:translate-x-0 whitespace-nowrap shrink-0"
             >
               <span>Get a Demo</span>
-              <ArrowRight className="w-3.5 h-3.5 text-white" />
+              <ArrowRight className="w-3.5 h-3.5 text-white shrink-0" />
             </button>
 
             {/* Mobile Menu Toggle Button */}
             <button
               type="button"
               onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-              className="lg:hidden p-2 min-w-[40px] min-h-[40px] rounded-xl text-slate-900 hover:bg-black/5 transition-colors flex items-center justify-center"
+              className="lg:hidden p-2 min-w-[40px] min-h-[40px] rounded-xl text-slate-900 hover:bg-black/5 transition-colors flex items-center justify-center shrink-0"
               aria-label="Toggle navigation menu"
             >
               {mobileMenuOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
@@ -509,7 +509,7 @@ export const Header: React.FC = () => {
 
         {/* Mobile Navigation Drawer */}
         {mobileMenuOpen && (
-          <div className="lg:hidden mt-3 pt-3 border-t border-slate-300/80 space-y-1 animate-in slide-in-from-top-2 duration-200">
+          <div className="lg:hidden mt-3 pt-3 border-t border-slate-300/80 space-y-1 max-h-[calc(100dvh-6rem)] overflow-y-auto animate-in slide-in-from-top-2 duration-200">
             <Link
               href="/"
               onClick={() => {

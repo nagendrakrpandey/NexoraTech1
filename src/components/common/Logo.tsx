@@ -39,8 +39,8 @@ const VARIANT_CONFIG: Record<
     defaultWidth: 230,
     defaultHeight: 52,
     outerGap: "gap-3",
-    innerClass: "relative block transition-transform duration-300 group-hover:scale-[1.02]",
-    imageClass: "h-10 w-auto object-contain filter drop-shadow-[0_2px_12px_rgba(41,211,232,0.25)] shrink-0",
+    innerClass: "relative block min-w-0 transition-transform duration-300 group-hover:scale-[1.02]",
+    imageClass: "h-9 sm:h-10 w-auto max-w-full object-contain filter drop-shadow-[0_2px_12px_rgba(41,211,232,0.25)]",
   },
   stacked: {
     src: "/assets/logo/nexora-logo-tight.png",
@@ -48,8 +48,8 @@ const VARIANT_CONFIG: Record<
     defaultWidth: 220,
     defaultHeight: 132,
     outerGap: "gap-3",
-    innerClass: "relative block transition-transform duration-300 group-hover:scale-[1.02]",
-    imageClass: "h-14 w-auto object-contain shrink-0",
+    innerClass: "relative block min-w-0 transition-transform duration-300 group-hover:scale-[1.02]",
+    imageClass: "h-14 w-auto max-w-full object-contain",
   },
   horizontal: {
     src: "/assets/logo/nexora-logo-horizontal.png",
@@ -57,8 +57,8 @@ const VARIANT_CONFIG: Record<
     defaultWidth: 205,
     defaultHeight: 42,
     outerGap: "gap-3",
-    innerClass: "relative transition-transform duration-300 group-hover:scale-[1.02] flex items-center",
-    imageClass: "h-9 sm:h-10 w-auto object-contain shrink-0",
+    innerClass: "relative min-w-0 max-w-full transition-transform duration-300 group-hover:scale-[1.02] flex items-center",
+    imageClass: "h-8 sm:h-9 md:h-10 w-auto max-w-full object-contain",
   },
 };
 
@@ -78,7 +78,7 @@ export const Logo: React.FC<LogoProps> = ({
   const config = VARIANT_CONFIG[resolvedVariant];
 
   return (
-    <span className={`inline-flex items-center ${config.outerGap} shrink-0 group ${className}`}>
+    <span className={`inline-flex items-center ${config.outerGap} min-w-0 group ${className}`}>
       <span className={config.innerClass}>
         <Image
           src={config.src}
